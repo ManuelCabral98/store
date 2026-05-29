@@ -20,25 +20,21 @@ class ProductsController < ApplicationController
     end
   end
 
-  private
-    def product_params
-      params.expect(product: [ :name ])
-    end
-
-
-  def edit 
+  def edit
     @product = Product.find(params[:id])
+  end
 
   def update
     @product = Product.find(params[:id])
     if @product.update(product_params)
       redirect_to @product
-    else 
+    else
       render :edit, status: :unprocessable_entity
+    end
   end
 
-  private 
+  private
     def product_params
-      params.expect(product: [:name])
+      params.expect(product: [ :name ])
     end
 end
