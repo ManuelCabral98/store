@@ -1,24 +1,4 @@
-# README
+# Getting started with Rails
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
-
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+This project was made with learning goals, set up the bases of Rails and familiarize with its architecture.
+Now I'm developing another Rails app from scratch to establish the foundations of the knowledge
